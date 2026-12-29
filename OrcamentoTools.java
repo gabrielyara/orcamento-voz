@@ -8,7 +8,6 @@ import org.springframework.ai.tool.annotation.Tool;
 import org.springframework.ai.tool.annotation.ToolParam;
 import org.springframework.stereotype.Component;
 
-/** Funções reais da aplicação que o modelo pode acionar. */
 @Component
 public class OrcamentoTools {
     private final TransacaoService service;
